@@ -1,0 +1,10 @@
+namespace: staging
+
+resources:
+  - namespace.yaml
+  - task-service
+  - mailer-service
+  - auth-service
+  - api-service
+  - kafka
+  - zookeeper

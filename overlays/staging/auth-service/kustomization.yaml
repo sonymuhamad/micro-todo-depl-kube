@@ -1,0 +1,12 @@
+namespace: staging
+
+resources:
+  - ../../../_base/auth-service
+  - configmap.yaml
+  - service.yaml
+
+patches:
+  - path: deployment.yaml
+    target:
+      kind: Deployment
+      name: auth-service

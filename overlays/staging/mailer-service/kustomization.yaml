@@ -1,0 +1,11 @@
+namespace: staging
+
+resources:
+  - ../../../_base/mailer-service
+  - configmap.yaml
+
+patches:
+  - path: deployment.yaml
+    target:
+      kind: Deployment
+      name: mailer-service

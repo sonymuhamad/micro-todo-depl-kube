@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: api-gateway-config
+data:
+  AUTH_SERVICE_URL: "http://auth-service.staging.svc.cluster.local/api"
+  TASK_SERVICE_URL: "http://task-service.staging.svc.cluster.local/api"
+
+  SERVER_PORT: "8085"
+
+  JWT_SECRET: "e906d15164f621566845b8a00d3c1df24ddcd688a1e3199da31be00f817ba6799a7255c8"
+  # AUTH_SERVICE_URL=host.docker.internal:8081/api
+  # TASK_SERVICE_URL=host.docker.internal:8082/api

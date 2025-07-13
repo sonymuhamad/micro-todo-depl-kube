@@ -1,0 +1,20 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mailer-service-config
+data:
+  ENV: "staging"
+
+  KAFKA_BROKERS: "kafka-0.kafka-headless.staging.svc.cluster.local:9092,kafka-1.kafka-headless.staging.svc.cluster.local:9092,kafka-2.kafka-headless.staging.svc.cluster.local:9092"
+  KAFKA_TOPICS: "send-mail"
+  KAFKA_GROUP_ID: "mailer-service"
+
+  SMTP_HOST: "smtp.gmail.com"
+  SMTP_USERNAME: "namaguasony@gmail.com"
+  SMTP_PASSWORD: "tnar zxon lfxn uiyq"
+  SMTP_PORT: "587"
+  SMTP_SKIP_INSECURE: "true"
+  SMTP_FROM: "namaguasony@gmail.com"
+
+  TASK_SERVICE_GRPC_SERVER: "task-service:9092"
+  USER_SERVICE_GRPC_SERVER: "auth-service:9091"

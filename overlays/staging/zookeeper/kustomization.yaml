@@ -1,0 +1,10 @@
+namespace: staging
+
+resources:
+  - ../../../_base/zookeeper
+
+patches:
+  - path: statefulset.yaml
+    target:
+      kind: StatefulSet
+      name: zookeeper

@@ -1,0 +1,11 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: task-service
+spec:
+  replicas: 2
+  template:
+    spec:
+      containers:
+        - name: task-service
+          image: sonymuhamad/todo-task-service:40070f13c1acc3515cde04fe83e2351937c49931

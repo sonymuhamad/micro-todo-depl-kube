@@ -1,0 +1,11 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mailer-service
+spec:
+  replicas: 3
+  template:
+    spec:
+      containers:
+        - name: mailer-service
+          image: sonymuhamad/todo-mailer-service:68e23a350e7ad92b6e7a47e7312410bfc8848074

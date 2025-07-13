@@ -1,0 +1,12 @@
+namespace: staging
+
+resources:
+  - ../../../_base/task-service
+  - configmap.yaml
+  - service.yaml
+
+patches:
+  - path: deployment.yaml
+    target:
+      kind: Deployment
+      name: task-service

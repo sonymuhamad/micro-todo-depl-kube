@@ -1,0 +1,11 @@
+namespace: staging
+
+resources:
+  - ../../../_base/kafka
+  - configmap.yaml
+
+patches:
+  - path: statefulset.yaml
+    target:
+      kind: StatefulSet
+      name: kafka

@@ -1,0 +1,11 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: api-gateway-service
+spec:
+  replicas: 3
+  template:
+    spec:
+      containers:
+        - name: api-gateway-service
+          image: sonymuhamad/todo-api-service:b463af8014c1a8957a91f661fccbf34f140923f8

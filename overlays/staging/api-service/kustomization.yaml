@@ -1,0 +1,12 @@
+namespace: staging
+
+resources:
+  - ../../../_base/api-service
+  - configmap.yaml
+  - ingress.yaml
+
+patches:
+  - path: deployment.yaml
+    target:
+      kind: Deployment
+      name: api-gateway-service

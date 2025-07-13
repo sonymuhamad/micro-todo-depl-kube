@@ -1,0 +1,11 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: auth-service
+spec:
+  replicas: 2
+  template:
+    spec:
+      containers:
+        - name: auth-service
+          image: sonymuhamad/todo-auth-service:027cdfd1a4beab6217f28e6ce2bd2bff4e109ce9
